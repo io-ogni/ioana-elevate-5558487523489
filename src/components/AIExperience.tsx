@@ -21,7 +21,7 @@ const projects: Project[] = [
     icon: GraduationCap,
     title: "C1 German Prep App",
     description:
-      "A German C1 exam prep app with 560+ exercises, AI-powered writing evaluation, and telc-format practice. Built for my own exam — now open for others.",
+      "A German C1 exam prep app with 1100+ exercises, AI-powered writing evaluation, and telc-format practice. Built for my own exam — now open for others.",
     link: "https://c1-deutsch.ioana-ognibeni.eu/",
   },
   {
